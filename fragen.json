@@ -1,0 +1,540 @@
+[
+  {
+    "de": "Wie alt bist du?",
+    "en": "How old are you?",
+    "multiple": false,
+    "options": [
+      {
+        "de": "Unter 18 Jahre",
+        "en": "Under 18",
+        "tags": []
+      },
+      {
+        "de": "18 Jahre oder älter",
+        "en": "18 or older",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Wie gut sprichst du Deutsch?",
+    "en": "How well do you speak German?",
+    "multiple": false,
+    "options": [
+      {
+        "de": "Kaum oder gar nicht – ich brauche Englisch",
+        "en": "Little or none – I need English",
+        "tags": []
+      },
+      {
+        "de": "Etwas Deutsch",
+        "en": "Some German",
+        "tags": []
+      },
+      {
+        "de": "Gut",
+        "en": "Well",
+        "tags": []
+      },
+      {
+        "de": "Fließend oder Muttersprache",
+        "en": "Fluent or native speaker",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Benötigst du bei deiner Freiwilligentätigkeit besondere Unterstützung?",
+    "en": "Do you need additional support when volunteering?",
+    "multiple": false,
+    "options": [
+      {
+        "de": "Ja, aufgrund einer sichtbaren Behinderung",
+        "en": "Yes, due to a visible disability",
+        "tags": []
+      },
+      {
+        "de": "Ja, aufgrund einer nicht sichtbaren Behinderung",
+        "en": "Yes, due to a non-visible disability",
+        "tags": []
+      },
+      {
+        "de": "Ja, aus anderen Gründen",
+        "en": "Yes, for other reasons",
+        "tags": []
+      },
+      {
+        "de": "Nein",
+        "en": "No",
+        "tags": []
+      },
+      {
+        "de": "Keine Angabe",
+        "en": "Prefer not to say",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Wie würdest du deine Freizeit am liebsten verbringen?",
+    "en": "How would you most like to spend your free time?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Mit Tieren",
+        "en": "With animals",
+        "tags": [
+          "Tierschutz"
+        ]
+      },
+      {
+        "de": "In der Natur",
+        "en": "Out in nature",
+        "tags": [
+          "Klima, Natur & Nachhaltigkeit"
+        ]
+      },
+      {
+        "de": "Mit älteren Menschen",
+        "en": "With older people",
+        "tags": [
+          "Menschen im Alter"
+        ]
+      },
+      {
+        "de": "Mit Kindern und Jugendlichen",
+        "en": "With children and young people",
+        "tags": [
+          "Kinder, Jugendliche & Familien"
+        ]
+      },
+      {
+        "de": "Beim Sport",
+        "en": "Doing sports",
+        "tags": [
+          "Sport & Bewegung"
+        ]
+      },
+      {
+        "de": "Mit kreativen Hobbys",
+        "en": "Creative hobbies",
+        "tags": [
+          "Kunst und Kultur"
+        ]
+      },
+      {
+        "de": "Am Computer",
+        "en": "On a computer",
+        "tags": [
+          "Digitales Engagement"
+        ]
+      },
+      {
+        "de": "Andere Kulturen entdecken",
+        "en": "Discovering other cultures",
+        "tags": [
+          "Diversity & Vielfalt",
+          "Engagement im Ausland",
+          "Flucht & Integration"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Was würdest du gerne auf der Welt verändern?",
+    "en": "What would you like to change in the world?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Umwelt schützen",
+        "en": "Protect the environment",
+        "tags": [
+          "Klima, Natur & Nachhaltigkeit"
+        ]
+      },
+      {
+        "de": "Faire Behandlung für alle",
+        "en": "Fair treatment for everyone",
+        "tags": [
+          "Demokratie & Menschenrechte",
+          "Diversity & Vielfalt"
+        ]
+      },
+      {
+        "de": "Menschen in Not helfen",
+        "en": "Help people in need",
+        "tags": [
+          "Menschen in besonderen Lebenslagen",
+          "Katastrophen-, Hilfs- & Rettungsdienste"
+        ]
+      },
+      {
+        "de": "Tiere schützen",
+        "en": "Protect animals",
+        "tags": [
+          "Tierschutz"
+        ]
+      },
+      {
+        "de": "Zusammenleben verbessern",
+        "en": "Improve community life",
+        "tags": [
+          "Nachbarschaftshilfe",
+          "Flucht & Integration"
+        ]
+      },
+      {
+        "de": "Bildung für alle",
+        "en": "Education for everyone",
+        "tags": [
+          "Bildung",
+          "Entwicklungszusammenarbeit"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Was kannst du besonders gut?",
+    "en": "What are you particularly good at?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Zuhören und Trost spenden",
+        "en": "Listening and comforting",
+        "tags": [
+          "Gesundheit & Selbsthilfe",
+          "Menschen in besonderen Lebenslagen",
+          "Menschen im Alter"
+        ]
+      },
+      {
+        "de": "Etwas erklären",
+        "en": "Explaining things",
+        "tags": [
+          "Bildung",
+          "Kinder, Jugendliche & Familien"
+        ]
+      },
+      {
+        "de": "Praktisch anpacken",
+        "en": "Practical help",
+        "tags": [
+          "Nachbarschaftshilfe",
+          "Sonstiges Engagement"
+        ]
+      },
+      {
+        "de": "Andere motivieren",
+        "en": "Motivating others",
+        "tags": [
+          "Sport & Bewegung",
+          "Kinder, Jugendliche & Familien"
+        ]
+      },
+      {
+        "de": "Kreative Ideen entwickeln",
+        "en": "Creative ideas",
+        "tags": [
+          "Kunst und Kultur"
+        ]
+      },
+      {
+        "de": "Technische Probleme lösen",
+        "en": "Solving technical problems",
+        "tags": [
+          "Digitales Engagement"
+        ]
+      },
+      {
+        "de": "In schwierigen Situationen Ruhe bewahren",
+        "en": "Staying calm in difficult situations",
+        "tags": [
+          "Katastrophen-, Hilfs- & Rettungsdienste"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Mit wem würdest du gerne mehr Zeit verbringen?",
+    "en": "Who would you like to spend more time with?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Kindern und Jugendlichen",
+        "en": "Children and young people",
+        "tags": [
+          "Kinder, Jugendliche & Familien"
+        ]
+      },
+      {
+        "de": "Älteren Menschen",
+        "en": "Older people",
+        "tags": [
+          "Menschen im Alter"
+        ]
+      },
+      {
+        "de": "Menschen aus anderen Ländern",
+        "en": "People from other countries",
+        "tags": [
+          "Flucht & Integration",
+          "Diversity & Vielfalt"
+        ]
+      },
+      {
+        "de": "Menschen mit Behinderungen",
+        "en": "People with disabilities",
+        "tags": [
+          "Menschen mit Beeinträchtigung"
+        ]
+      },
+      {
+        "de": "Menschen in schwierigen Lebenslagen",
+        "en": "People going through difficult times",
+        "tags": [
+          "Menschen in besonderen Lebenslagen",
+          "Gesundheit & Selbsthilfe"
+        ]
+      },
+      {
+        "de": "Tieren",
+        "en": "Animals",
+        "tags": [
+          "Tierschutz"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Du hast einen Nachmittag frei. Was klingt spannend?",
+    "en": "You have a free afternoon. What sounds exciting?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Eine Veranstaltung organisieren",
+        "en": "Organising an event",
+        "tags": [
+          "Kunst und Kultur",
+          "Sonstiges Engagement"
+        ]
+      },
+      {
+        "de": "Einen Garten gestalten",
+        "en": "Creating a garden",
+        "tags": [
+          "Klima, Natur & Nachhaltigkeit"
+        ]
+      },
+      {
+        "de": "Einen Erste-Hilfe-Kurs besuchen",
+        "en": "Taking a first aid course",
+        "tags": [
+          "Katastrophen-, Hilfs- & Rettungsdienste",
+          "Gesundheit & Selbsthilfe"
+        ]
+      },
+      {
+        "de": "Ein Video oder einen Podcast erstellen",
+        "en": "Making a video or podcast",
+        "tags": [
+          "Digitales Engagement",
+          "Kunst und Kultur"
+        ]
+      },
+      {
+        "de": "Bei einem Sportturnier mitmachen",
+        "en": "Joining a sports tournament",
+        "tags": [
+          "Sport & Bewegung"
+        ]
+      },
+      {
+        "de": "Jemandem beim Lernen helfen",
+        "en": "Helping someone learn",
+        "tags": [
+          "Bildung"
+        ]
+      },
+      {
+        "de": "Einen einsamen Menschen besuchen",
+        "en": "Visiting someone who is lonely",
+        "tags": [
+          "Menschen im Alter",
+          "Nachbarschaftshilfe"
+        ]
+      },
+      {
+        "de": "Bei einer Tierrettung helfen",
+        "en": "Helping rescue animals",
+        "tags": [
+          "Tierschutz"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Was würdest du gerne Neues ausprobieren?",
+    "en": "What would you like to try?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Andere Kulturen kennenlernen",
+        "en": "Getting to know other cultures",
+        "tags": [
+          "Diversity & Vielfalt",
+          "Flucht & Integration"
+        ]
+      },
+      {
+        "de": "Menschen in Not helfen",
+        "en": "Helping people in need",
+        "tags": [
+          "Katastrophen-, Hilfs- & Rettungsdienste",
+          "Menschen in besonderen Lebenslagen"
+        ]
+      },
+      {
+        "de": "Mich für die Rechte anderer einsetzen",
+        "en": "Standing up for other people’s rights",
+        "tags": [
+          "Demokratie & Menschenrechte"
+        ]
+      },
+      {
+        "de": "Ein kreatives Projekt umsetzen",
+        "en": "Creating an artistic project",
+        "tags": [
+          "Kunst und Kultur"
+        ]
+      },
+      {
+        "de": "Mehr über Natur lernen",
+        "en": "Learning about nature",
+        "tags": [
+          "Klima, Natur & Nachhaltigkeit"
+        ]
+      },
+      {
+        "de": "Mich mit Glauben beschäftigen",
+        "en": "Exploring faith",
+        "tags": [
+          "Religiöse Gemeinschaften"
+        ]
+      },
+      {
+        "de": "Menschen im Ausland unterstützen",
+        "en": "Supporting people abroad",
+        "tags": [
+          "Engagement im Ausland",
+          "Entwicklungszusammenarbeit"
+        ]
+      },
+      {
+        "de": "Digitale Fähigkeiten lernen",
+        "en": "Learning digital skills",
+        "tags": [
+          "Digitales Engagement"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "de": "Was würde dich am Ende eines Tages glücklich machen?",
+    "en": "What would make you happy at the end of a day?",
+    "multiple": true,
+    "options": [
+      {
+        "de": "Jemandem ein Lächeln schenken",
+        "en": "Making someone smile",
+        "tags": [
+          "Menschen im Alter",
+          "Menschen mit Beeinträchtigung",
+          "Kinder, Jugendliche & Familien"
+        ]
+      },
+      {
+        "de": "Ein Tier versorgen",
+        "en": "Caring for an animal",
+        "tags": [
+          "Tierschutz"
+        ]
+      },
+      {
+        "de": "Etwas Gutes für die Umwelt tun",
+        "en": "Doing something good for the environment",
+        "tags": [
+          "Klima, Natur & Nachhaltigkeit"
+        ]
+      },
+      {
+        "de": "Jemandem etwas beibringen",
+        "en": "Teaching someone something",
+        "tags": [
+          "Bildung"
+        ]
+      },
+      {
+        "de": "Gemeinsam etwas schaffen",
+        "en": "Creating something together",
+        "tags": [
+          "Nachbarschaftshilfe",
+          "Kunst und Kultur",
+          "Sonstiges Engagement"
+        ]
+      },
+      {
+        "de": "Jemandem in einer schwierigen Situation helfen",
+        "en": "Helping someone in a difficult situation",
+        "tags": [
+          "Gesundheit & Selbsthilfe",
+          "Katastrophen-, Hilfs- & Rettungsdienste",
+          "Menschen in besonderen Lebenslagen"
+        ]
+      },
+      {
+        "de": "Die Welt gerechter machen",
+        "en": "Making the world fairer",
+        "tags": [
+          "Demokratie & Menschenrechte",
+          "Diversity & Vielfalt",
+          "Entwicklungszusammenarbeit"
+        ]
+      },
+      {
+        "de": "Ich weiß es noch nicht",
+        "en": "I’m not sure yet",
+        "tags": []
+      }
+    ]
+  }
+]
