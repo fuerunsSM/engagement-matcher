@@ -36,3 +36,5 @@ main{max-width:1200px}header{margin-bottom:28px}.home img{width:clamp(125px,22vw
 
 /* v0.4 design: explicit contrast in wheel promotion */
 .menu .wheel-promo h2,.menu .wheel-promo p{color:#303030}.menu .wheel-promo button.primary{background:#654495;color:#fff;border-color:#654495}
+
+.wheel-winner{padding:0;overflow:hidden}.wheel-winner .wheel-success{display:block;background:#654495;color:#fff;text-align:center;padding:24px;margin:0;border:0;border-radius:0}.wheel-winner .wheel-success h2{color:#fff;font-size:clamp(26px,5vw,36px);margin:0 0 8px}.wheel-winner .wheel-success h3{color:#fff;font-size:clamp(19px,4vw,25px);margin:0 0 10px}.wheel-winner .wheel-success p{color:#fff;margin:0}.wheel-winner > :not(.wheel-success){margin:16px}.wheel-winner .result{margin:16px}
